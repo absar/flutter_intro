@@ -1,3 +1,8 @@
+## [2.5.0] 2026-11-27
+* BREAKING: Flutter 3.47 updates
+* Upgrade dependencies
+* Android migrate to Gradle and AGP 9+
+
 ## [2.4.4] 2026-08-21
 * Upgrade dependencies
 
